@@ -1,0 +1,190 @@
+ .parent{
+    background-color: aliceblue;
+ }
+ 
+ .David-Ehap{
+    background-color:rgb(30,73,120);
+    text-align: center;
+    color: white;
+    width: 80%;
+    margin: auto;
+    padding: 3px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+}
+button{
+    margin: 10px 5px;
+    border-radius: 15px;
+    color: white;
+    background-color: transparent;
+    border: 1px gray solid;
+    padding: 7px;
+
+}
+.p1{
+    color:rgb(3, 232, 232);
+}
+.about-me{
+    background-color:white ;
+    color:rgb(4, 36, 71);
+    width: 80%;
+    margin: auto;
+    padding: 3px;
+    border: 5px transparent solid;
+    border-radius: 15px;
+    margin-top: 10px ;
+    padding: 7px;
+    
+}
+img{
+    float: left;
+    width: 100px;
+    border-radius: 50%;
+    border: 1px rgb(3, 232, 232) solid;
+    margin: 0 10px 30px 10px;
+    
+}
+.span1{
+    
+    color:rgb(36, 90, 147);
+    
+}
+.b-1{
+    background-color:rgb(30,73,120) ;
+    color: white;
+    border: 1px;
+    border-radius: 5px;
+}
+.my-skills{
+     background-color:white ;
+    color:rgb(4, 36, 71);
+    width: 80%;
+    margin: auto;
+    padding: 3px;
+    border: 5px transparent solid;
+    border-radius: 15px;
+    margin-top: 10px ;
+    padding: 7px;
+    
+    
+}  
+ .html5{
+    background-color: aliceblue;
+    border-radius: 15px;
+    padding: 10px ;
+    border:1px rgb(3, 232, 232) solid;
+    margin: 10px 5px 10px 20px;
+    
+    
+float: left;
+
+}
+.css3{
+    background-color: aliceblue;
+    border-radius: 15px;
+    padding: 10px ;
+    border:1px rgb(3, 232, 232) solid;
+    margin: 10px 5px 10px 20px;
+    
+float: left;
+}
+.javascript{
+    background-color: aliceblue;
+    border-radius: 15px;
+    padding: 10px ;
+    border:1px rgb(3, 232, 232) solid;
+    margin: 10px 5px 10px 20px;
+    
+float: left;
+}
+.react{
+    background-color: aliceblue;
+    border-radius: 15px;
+    padding: 10px ;
+    border:1px rgb(3, 232, 232) solid;
+    margin: 10px 5px 10px 20px;
+    
+float: left;
+}   
+.clear{
+    clear: left;
+}
+
+
+h3{
+    color:rgb(36, 90, 147);
+}
+.experience{
+    background-color:white ;
+    color:rgb(4, 36, 71);
+    width: 80%;
+    margin: auto;
+    padding: 3px;
+    border: 5px transparent solid;
+    border-radius: 15px;
+    margin-top: 10px ;
+    padding: 7px;
+.s-front-end{
+     background-color:aliceblue ;
+    color:rgb(0, 0, 0);
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 10px ;
+    padding: 5px;
+    border-left:rgb(30,73,120) solid ;
+}
+}
+.img-1{
+    float: left;
+    width: 80px;
+    border-radius: 5%;
+    border: 2px  rgb(92, 164, 215) solid;
+    margin: 0 10px 30px 10px;
+    
+}
+h5{
+    color: rgb(92, 164, 215) ;
+} 
+.front-end{
+     background-color:aliceblue ;
+    color:rgb(0, 0, 0);
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 10px ;
+    padding: 5px;
+    border-left:rgb(30,73,120) solid ;
+
+}
+.img-2{
+     float: left;
+    width: 80px;
+    border-radius: 5%;
+    border: 2px  rgb(92, 164, 215) solid;
+    margin: 0 10px 30px 10px;
+}
+.contact-me{
+    background-color:rgb(30,73,120);
+    color: white;
+    width: 80%;
+    margin: auto;
+    padding: 3px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.finish{
+     background-color:rgb(4, 5, 35);
+    color: white;
+    width: 80%;
+    margin: auto;
+    padding: 3px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+.span2{
+color: blue;
+}
